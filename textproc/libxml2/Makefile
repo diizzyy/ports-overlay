@@ -1,5 +1,6 @@
 PORTNAME=	libxml2
 DISTVERSION=	2.15.4
+PORTREVISION=	1
 CATEGORIES=	textproc gnome
 MASTER_SITES=	GNOME
 DIST_SUBDIR=	gnome
@@ -10,7 +11,7 @@ WWW=		http://xmlsoft.org/
 
 LICENSE=	MIT
 
-USES=		cpe iconv meson pkgconfig:both tar:xz
+USES=		cpe iconv meson pkgconfig tar:xz
 CPE_VENDOR=	xmlsoft
 USE_LDCONFIG=	yes
 
