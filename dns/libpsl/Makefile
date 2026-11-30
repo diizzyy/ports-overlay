@@ -1,5 +1,5 @@
 PORTNAME=	libpsl
-DISTVERSION=	0.23.0
+DISTVERSION=	0.23.3
 CATEGORIES=	dns
 MASTER_SITES=	https://github.com/rockdaboot/${PORTNAME}/releases/download/${DISTVERSION}/
 
@@ -30,7 +30,7 @@ MESON_ARGS=	--default-library=both \
 
 OPTIONS_SINGLE=		IDNA
 OPTIONS_SINGLE_IDNA=	ICU IDN2
-OPTIONS_DEFAULT=	IDN2
+OPTIONS_DEFAULT=	ICU
 
 ICU_DESC=		Use devel/icu (IDNA2008 UTS\#46 library)
 IDN2_DESC=		Use dns/libidn2 (IDNA2008 library)
