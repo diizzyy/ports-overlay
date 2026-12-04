@@ -1,6 +1,7 @@
 #!/bin/sh
 rm -rf /usr/ports/archivers/liblz4
 rm -rf /usr/ports/archivers/zstd
+rm -rf /usr/ports/archivers/zstd-cmake-helpers
 rm -rf /usr/ports/audio/flac
 rm -rf /usr/ports/audio/libogg
 rm -rf /usr/ports/audio/opus
@@ -27,6 +28,7 @@ rm -rf /usr/ports/www/llhttp
 rm -rf /usr/ports/www/nghttp2
 cp -Rp archivers/liblz4 /usr/ports/archivers/liblz4
 cp -Rp archivers/zstd /usr/ports/archivers/zstd
+cp -Rp archivers/zstd-cmake-helpers /usr/ports/archivers/zstd-cmake-helpers
 cp -Rp audio/flac /usr/ports/audio/flac
 cp -Rp audio/libogg /usr/ports/audio/libogg
 cp -Rp audio/opus /usr/ports/audio/opus
