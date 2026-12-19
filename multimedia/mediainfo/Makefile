@@ -1,5 +1,5 @@
 PORTNAME=	mediainfo
-DISTVERSION=	26.10
+DISTVERSION=	26.12
 CATEGORIES=	multimedia
 MASTER_SITES=	https://mediaarea.net/download/source/${PORTNAME}/${DISTVERSION}/
 DISTNAME=	${PORTNAME}_${DISTVERSION}
@@ -22,6 +22,9 @@ DOS2UNIX_GLOB=	*.c *.cpp *.h
 DOS2UNIX_WRKSRC=${WRKDIR}
 USE_LDCONFIG=	yes
 
+EXTRACT_AFTER_ARGS=	--exclude MediaInfo/Source/GUI \
+			--exclude MediaInfo/Source/Resource \
+			--no-same-owner --no-same-permissions
 WRKSRC=		${WRKDIR}/MediaInfo/Project/GNU/CLI
 
 GNU_CONFIGURE=	yes
