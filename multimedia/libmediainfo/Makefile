@@ -1,5 +1,5 @@
 PORTNAME=	libmediainfo
-DISTVERSION=	26.10
+DISTVERSION=	26.12
 CATEGORIES=	multimedia
 MASTER_SITES=	https://mediaarea.net/download/source/${PORTNAME}/${DISTVERSION}/
 DISTNAME=	${PORTNAME}_${DISTVERSION}
@@ -12,8 +12,7 @@ WWW=		https://mediaarea.net/en/MediaInfo \
 LICENSE=	BSD2CLAUSE
 LICENSE_FILE=	${WRKSRC}/../../License.html
 
-LIB_DEPENDS=	libtinyxml2.so:textproc/tinyxml2 \
-		libzen.so:multimedia/libzen
+LIB_DEPENDS=	libzen.so:multimedia/libzen
 
 USES=		cmake compiler:c++23-lang dos2unix localbase:ldflags pathfix \
 		pkgconfig tar:xz
@@ -21,13 +20,12 @@ DOS2UNIX_GLOB=	*.c *.cmake.in *.cpp *.h *.pc.in *.txt
 DOS2UNIX_WRKSRC=${WRKDIR}
 USE_LDCONFIG=	yes
 
-EXTRACT_AFTER_ARGS=	--exclude MediaInfoLib/Source/ThirdParty/tinyxml2 \
-			--no-same-owner --no-same-permissions
 WRKSRC=		${WRKDIR}/MediaInfoLib/Project/CMake
 
 PLIST_SUB=	DISTVERSION=${DISTVERSION:S/.//}
 
 CMAKE_ON=	BUILD_SHARED_LIBS
+CMAKE_OFF=	ENABLE_BROTLI
 CMAKE_ARGS=	-DCMAKE_CXX_STANDARD=23
 
 OPTIONS_DEFINE=	CURL
