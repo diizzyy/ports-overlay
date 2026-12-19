@@ -1,5 +1,5 @@
 PORTNAME=	sqlite3
-DISTVERSION=	3.54.1
+DISTVERSION=	3.55.0
 PORTEPOCH=	1
 CATEGORIES=	databases
 MASTER_SITES=	https://www3.sqlite.org/2026/:sqlite3src \
@@ -138,7 +138,6 @@ post-install:
 	${STRIP_CMD} ${STAGEDIR}${PREFIX}/lib/tcl${TCL_VER}/${PORTNAME}/libsqlite${DISTVERSION}.so
 .  endif
 .  if ${SQLITE3_SLAVE} == tools
-	${INSTALL_PROGRAM} ${WRKSRC}/dbdump ${STAGEDIR}${PREFIX}/bin/sqlite3_dbdump
 	${INSTALL_PROGRAM} ${WRKSRC}/showdb ${STAGEDIR}${PREFIX}/bin/sqlite3_showdb
 	${INSTALL_PROGRAM} ${WRKSRC}/showstat4 ${STAGEDIR}${PREFIX}/bin/sqlite3_showstat4
 	${INSTALL_PROGRAM} ${WRKSRC}/showjournal ${STAGEDIR}${PREFIX}/bin/sqlite3_showjournal
