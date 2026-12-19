@@ -1,6 +1,8 @@
 PORTNAME=	libzen
-DISTVERSION=	0.4.41.20260911
+DISTVERSION=	0.4.42
 CATEGORIES=	multimedia
+MASTER_SITES=	https://mediaarea.net/download/source/${PORTNAME}/${DISTVERSION}/
+DISTNAME=	${PORTNAME}_${DISTVERSION}
 
 MAINTAINER=	sunpoet@FreeBSD.org
 COMMENT=	ZenLib used by MediaInfo and its library
@@ -12,14 +14,10 @@ LICENSE_FILE=	${WRKSRC}/../../License.txt
 
 USES=		cmake compiler:c++23-lang dos2unix pathfix pkgconfig tar:xz
 DOS2UNIX_GLOB=	*.c *.cmake.in *.cpp *.h *.pc.in *.txt
-DOS2UNIX_WRKSRC=${WRKDIR}
+DOS2UNIX_WRKSRC=${WRKDIR}/ZenLib
 USE_LDCONFIG=	yes
 
-USE_GITHUB=	yes
-GH_ACCOUNT=	MediaArea
-GH_PROJECT=	ZenLib
-GH_TAGNAME=	07c0ef8
-
+WRKSRC=		${WRKDIR}/ZenLib
 WRKSRC_SUBDIR=	Project/CMake
 
 CMAKE_ARGS=	-DCMAKE_CXX_STANDARD=23

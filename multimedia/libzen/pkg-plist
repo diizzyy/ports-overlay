@@ -33,5 +33,5 @@ lib/cmake/zenlib/ZenLibTargets-%%CMAKE_BUILD_TYPE%%.cmake
 lib/cmake/zenlib/ZenLibTargets.cmake
 lib/libzen.so
 lib/libzen.so.0
-lib/libzen.so.0.4.41
+lib/libzen.so.0.4.42
 libdata/pkgconfig/libzen.pc
